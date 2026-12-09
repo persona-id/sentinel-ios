@@ -13,8 +13,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "PersonaSentinel",
-      url: "https://storage.googleapis.com/sdk.withpersona.com/ios/v2/releases/4.0.2-beta.2/PersonaSentinel.xcframework.zip",
-      checksum: "e44ae2e10a85e4422ca911e14283bee345c789957b26bb6df49b4d7abe3c1cd8"
+      url: "https://github.com/persona-id/sentinel-ios/releases/download/4.0.2-RC/PersonaSentinel.xcframework.zip",
+      checksum: "769eda8f3ec6996eb1415ead7e811389d27977a482f1a5313cc3e38486d83b48"
     )
   ]
 )
