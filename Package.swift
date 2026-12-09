@@ -13,7 +13,7 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "PersonaSentinel",
-      url: "https://github.com/persona-id/sentinel-ios/releases/download/4.0.2-RC/PersonaSentinel.xcframework.zip",
+      url: "https://github.com/persona-id/sentinel-ios/releases/download/4.0.2/PersonaSentinel.xcframework.zip",
       checksum: "769eda8f3ec6996eb1415ead7e811389d27977a482f1a5313cc3e38486d83b48"
     )
   ]
